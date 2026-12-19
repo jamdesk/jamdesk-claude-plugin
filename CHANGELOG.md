@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.33] - 2026-12-19
+
+### Changed
+- Added a plugin icon and privacy policy link for the plugin directory.
+- The README now points new users to the quickstart guide.
+
 ## [1.0.32] - 2026-11-07
 
 ### Added

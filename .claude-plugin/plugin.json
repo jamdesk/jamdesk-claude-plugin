@@ -1,7 +1,7 @@
 {
   "name": "jamdesk",
   "description": "Build Jamdesk documentation sites with Claude. Complete reference for 50 MDX components, docs.json configuration, 8 navigation patterns, CLI commands, and writing standards.",
-  "version": "1.0.32",
+  "version": "1.0.33",
   "author": {
     "name": "Jamdesk",
     "email": "support@jamdesk.com",
@@ -9,6 +9,15 @@
   },
   "homepage": "https://www.jamdesk.com/docs",
   "repository": "https://github.com/jamdesk/jamdesk-claude-plugin",
+  "privacyPolicyUrl": "https://www.jamdesk.com/privacy",
+  "icon": "./.claude-plugin/icon.png",
   "license": "Apache-2.0",
-  "keywords": ["documentation", "jamdesk", "mdx", "api-reference", "docs", "technical-writing"]
+  "keywords": [
+    "documentation",
+    "jamdesk",
+    "mdx",
+    "api-reference",
+    "docs",
+    "technical-writing"
+  ]
 }

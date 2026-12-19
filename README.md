@@ -28,13 +28,7 @@ Invoke the skill when working on Jamdesk documentation:
 
 Claude reads only the sections relevant to your task — the hub provides quick answers, and reference files load on demand for deep dives.
 
-**New to Jamdesk?** Get started:
-
-```bash
-npm install -g jamdesk
-jamdesk init my-docs && cd my-docs
-jamdesk dev
-```
+**New to Jamdesk?** Follow the [quickstart](https://jamdesk.com/docs/quickstart) to install the CLI and create your first project.
 
 ## What's Included
 
